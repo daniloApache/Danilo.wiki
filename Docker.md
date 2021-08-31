@@ -1,3 +1,10 @@
+# O que é um Container?
+Um container é um ambiente isolado utilizado para empacotar aplicações. Containers têm o objetivo de segregar e facilitar a portabilidade de aplicações em diferentes ambientes.
+
+Um container contém um conjunto de processos que são executados a partir de uma imagem, imagem esta que fornece todos os arquivos necessários. Os containers compartilham o mesmo kernel e isolam os processos da aplicação do restante do sistema operacional.
+
+***
+
 # O que é Docker?
 Esse conceito precisa ser compreendido em partes. O container é um ambiente isolado. Já o docker é uma plataforma open source na linguagem de programação Go, que possui alto desempenho e é desenvolvida diretamente no Google.
  
@@ -6,6 +13,8 @@ Assim, o docker agrupa partes de softwares de um sistema de arquivo completo e q
 Isso significa que tudo pode ser instalado no servidor e é armazenado nos containers. Dessa forma, os mesmos softwares e as suas versões podem ter uma execução facilitada em qualquer ambiente de desenvolvimento. 
 
 [Documentação](https://docs.docker.com/)
+
+***
 
 # Principais comandos
 ## Comandos relacionados às informações
