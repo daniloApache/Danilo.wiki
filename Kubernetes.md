@@ -6,7 +6,7 @@ Quando você faz a utilização de containers é preciso organizar, gerenciar e 
 # O que é o Kubernetes
 Kubernetes é um plataforma de código aberto, portável e extensiva para o gerenciamento de cargas de trabalho e serviços distribuídos em contêineres, que facilita tanto a configuração declarativa quanto a automação. Ele possui um ecossistema grande, e de rápido crescimento. Serviços, suporte, e ferramentas para Kubernetes estão amplamente disponíveis.
 
-*[Documentação](https://kubernetes.io/pt-br/docs/home/)
+* [Documentação](https://kubernetes.io/pt-br/docs/home/)
 
 ***
 
