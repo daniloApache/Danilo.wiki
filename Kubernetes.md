@@ -3,10 +3,10 @@ Quando você faz a utilização de containers é preciso organizar, gerenciar e 
 
 ## Kubernetes
 Kubernetes é um plataforma de código aberto, portável e extensiva para o gerenciamento de cargas de trabalho e serviços distribuídos em contêineres, que facilita tanto a configuração declarativa quanto a automação. Ele possui um ecossistema grande, e de rápido crescimento. Serviços, suporte, e ferramentas para Kubernetes estão amplamente disponíveis.
-* [Documentação kubernetes](https://kubernetes.io/pt-br/docs/home/)
+* [Documentação oficial kubernetes](https://kubernetes.io/pt-br/docs/home/)
 ## OpenShift
 O OpenShift é uma plataforma de código aberto desenvolvida pela Red Hat que auxilia no processo de orquestração de containers baseada em Kubernetes e containers Linux de maneira independente da plataforma na qual os containers serão executados.
-* [Documentação openshift](https://docs.openshift.com/)
+* [Documentação oficial openshift](https://docs.openshift.com/)
 
 ***
 
