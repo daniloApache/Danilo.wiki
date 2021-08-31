@@ -1,1 +1,27 @@
-Welcome to the Estudos wiki!
+## Conhecendo o Kubernetes
+* Para que serve o Kubernetes?
+* Como o Kubernetes funciona?
+* Quais são os principais componentes da ferramenta?
+* O que é, e para o que serve a API?
+* O que é, e para o que serve o kubectl?
+## Criando um cluster
+* Como iniciar um cluster?
+* Como fazer a instalação manual do kubectl?
+## Criando e entendendo os pods
+* O que é e para que serve um Pod?
+* Como utilizar o kubectl para criar um Pod?
+* Como criar um pod de maneira imperativa?
+* As desvantagens de criar recursos de maneira imperativa
+* As vantagens de criar recursos de maneira declarativa
+* Como funcionam as diferentes versões da API?
+## Expondo pods com services
+* O que são e para que servem os Services
+* Como garantir estabilidade de IP e DNS
+* Como criar um Service
+* Labels são responsáveis por definir a relação Service x Pod
+* Um ClusterIP funciona apenas dentro do cluster
+* Um NodePort expõe Pods para dentro e fora do cluster
+* Um LoadBalancer também é um NodePort e ClusterIP
+* Um LoadBalancer é capaz de automaticamente utilizar um balanceador de carga de um cloud provider
+## Aplicando services ao projeto
+
