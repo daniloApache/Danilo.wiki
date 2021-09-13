@@ -12,7 +12,7 @@ Assim, o docker agrupa partes de softwares de um sistema de arquivo completo e q
 
 Isso significa que tudo pode ser instalado no servidor e é armazenado nos containers. Dessa forma, os mesmos softwares e as suas versões podem ter uma execução facilitada em qualquer ambiente de desenvolvimento. 
 
-[Documentação](https://docs.docker.com/)
+[Documentação Oficial](https://docs.docker.com/)
 
 ***
 
